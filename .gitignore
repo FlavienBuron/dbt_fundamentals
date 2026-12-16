@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# dbt generated files
+**/target/
+**/dbt_packages/
+**/logs/
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
